@@ -2,6 +2,7 @@
 
 ## Open source contributions
 
+- **Orca** · Fixed stale Git diffs after in-place edits that preserve file size and modification time. [Merged PR #47639](https://github.com/stablyai/orca/pull/47639) · [Issue #47631](https://github.com/stablyai/orca/issues/47631)
 - **redis-py** · Fixed 1 ms float drift in datetime-to-millisecond expiry conversions. [Merged PR #4595](https://github.com/redis/redis-py/pull/4595)
 - **FastGPT** · Reported unmatched OpenSandbox file edits in the sandbox adapter. [Merged PR #8338](https://github.com/labring/FastGPT/pull/8338)
 - **Dify** · Fixed Arabic and Lao date formatting by loading their locale data. [Merged PR #45571](https://github.com/langgenius/dify/pull/45571)

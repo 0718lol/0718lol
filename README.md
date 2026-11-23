@@ -1,5 +1,12 @@
 # 0718lol
 
+## AI coding agent skills
+
+- **[pr-test-receipt](https://github.com/0718lol/pr-test-receipt)** · Pre-PR verification skill that checks your Git diff, isolates committed `HEAD` when the working tree is dirty, catches `0`-test false passes, and outputs a paste-ready PR Test Receipt.
+- **[skill-slim](https://github.com/0718lol/skill-slim)** · Usage-based health check and slim-down for AI coding agent skills, rules, and plugins across Claude Code, Codex, Gemini CLI, and Cursor.
+- **[verify-engineering-work](https://github.com/0718lol/verify-engineering-work)** · Risk-aware reliability workflow for AI coding agents: evidence, precise edits, validation, and measurable evaluation.
+- **[scout-before-build](https://github.com/0718lol/scout-before-build)** · Codex skill that scouts GitHub, product examples, and design references before building new projects.
+
 ## Open source contributions
 
 - **Orca** · Fixed stale Git diffs after in-place edits that preserve file size and modification time. [Merged PR #47639](https://github.com/stablyai/orca/pull/47639) · [Issue #47631](https://github.com/stablyai/orca/issues/47631)

@@ -9,9 +9,12 @@
 
 ## Open source contributions
 
-- **Orca** · Fixed stale Git diffs after in-place edits that preserve file size and modification time. [Merged PR #47639](https://github.com/stablyai/orca/pull/47639) · [Issue #47631](https://github.com/stablyai/orca/issues/47631)
+- **OpenAI Agents SDK** · Co-authored the `v0.26.1` fix for replaying Chat Completions handoffs with null reasoning content, and reported three additional streaming and strict-schema bugs fixed upstream. [Co-authored PR #6254](https://github.com/openai/openai-agents-python/pull/6254) · [Fixed PR #6251](https://github.com/openai/openai-agents-python/pull/6251) · [Fixed PR #6281](https://github.com/openai/openai-agents-python/pull/6281)
+- **Orca** · Fixed stale Git diffs after in-place edits preserving file size and mtime, mid-word apostrophes in task search, and literal `+`/`,` keybinding parsing. [Merged PR #47639](https://github.com/stablyai/orca/pull/47639) · [Merged PR #47614](https://github.com/stablyai/orca/pull/47614) · [Merged PR #47710](https://github.com/stablyai/orca/pull/47710)
+- **Babel** · Fixed compact decimal plural selection to use the rounded display value instead of the pre-rounding value. [Merged PR #1430](https://github.com/python-babel/babel/pull/1430) · [Issue #1429](https://github.com/python-babel/babel/issues/1429)
 - **redis-py** · Fixed 1 ms float drift in datetime-to-millisecond expiry conversions. [Merged PR #4595](https://github.com/redis/redis-py/pull/4595)
-- **FastGPT** · Reported unmatched OpenSandbox file edits in the sandbox adapter. [Merged PR #8338](https://github.com/labring/FastGPT/pull/8338)
+- **LangGraph** · Reported missing message IDs and split `(role, content)` tuples inside `Overwrite` on `DeltaChannels`. [Issue #9757](https://github.com/langchain-ai/langgraph/issues/9757) · [Merged fix #9772](https://github.com/langchain-ai/langgraph/pull/9772)
+- **FastGPT** · Fixed unmatched OpenSandbox file edits in the sandbox adapter, and reported dropped parallel tasks on stop. [Merged PR #8338](https://github.com/labring/FastGPT/pull/8338) · [Issue #8566](https://github.com/labring/FastGPT/issues/8566) · [Merged fix #8570](https://github.com/labring/FastGPT/pull/8570)
 - **Dify** · Fixed Arabic and Lao date formatting by loading their locale data. [Merged PR #45571](https://github.com/langgenius/dify/pull/45571)
 - **HAMi** · Documented global Helm settings and name overrides. [Merged PR #3208](https://github.com/Project-HAMi/HAMi/pull/3208)
 - **life-distributable** · Reported that `lifectl obs --until YYYY-MM-DD` excluded observations from the named day. The maintainer fixed it and credited the report. [Issue #146](https://github.com/mattabate/life-distributable/issues/146) · [Merged fix #147](https://github.com/mattabate/life-distributable/pull/147)
@@ -20,9 +23,13 @@
 
 ## Open pull requests
 
+- **CrewAI** · Proposed fixes for fail-closed hook allowlist filters and Anthropic HTTP(S) `image_url` conversion. [Open PR #9672](https://github.com/crewAIInc/crewAI/pull/9672) · [Open PR #9678](https://github.com/crewAIInc/crewAI/pull/9678)
+- **Dify** · Proposed resolving OpenAPI `$ref` and `allOf` schemas in custom tool parameters and bodies. [Open PR #46890](https://github.com/langgenius/dify/pull/46890)
+- **TanStack Query** · Proposed scoping abort signal consumption to each fetch. [Open PR #12717](https://github.com/TanStack/query/pull/12717)
+- **Babel** · Proposed fixes for DST fold intervals, changed-plural fuzzy marking, and Spanish list conjunctions. [Open PR #1501](https://github.com/python-babel/babel/pull/1501) · [Open PR #1504](https://github.com/python-babel/babel/pull/1504) · [Open PR #1505](https://github.com/python-babel/babel/pull/1505)
 - **Bruno** · Proposed a fix to preserve Unicode beside malformed URL escapes. [Open PR #9753](https://github.com/usebruno/bruno/pull/9753)
 - **Promptfoo** · Proposed a fix to resolve composed variable references safely. [Open PR #12248](https://github.com/promptfoo/promptfoo/pull/12248)
 - **aiohttp** · Proposed a fix for byte-length handling of stream `memoryview`s. [Open PR #14327](https://github.com/aio-libs/aiohttp/pull/14327)
 - **urllib3** · Proposed support for omitted filenames in multipart file tuple type annotations. [Open PR #5367](https://github.com/urllib3/urllib3/pull/5367)
 - **dateutil** · Proposed normalizing bare dates in `rruleset.rdate`/`exdate`. [Open PR #1663](https://github.com/dateutil/dateutil/pull/1663)
-- **Babel** · Proposed a fix for compact decimal plural selection after rounding. [Open PR #1430](https://github.com/python-babel/babel/pull/1430)
+- **Orca** · Proposed clarifying VS Code extension compatibility in editor docs. [Open PR #47626](https://github.com/stablyai/orca/pull/47626)

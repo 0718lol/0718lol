@@ -1,11 +1,23 @@
 # 0718lol
 
+I build tools that make AI coding agents **cheaper, leaner and more honest** — and fix bugs upstream in the libraries they run on.
+
+## ⭐ Featured
+
+- **[tokenpenny](https://github.com/0718lol/tokenpenny)** · See where your AI coding agents' tokens and dollars actually go — by project, branch and PR, across Claude Code, Codex, Gemini CLI, OpenCode and DeepSeek Harness. 100% local, zero config: `npx tokenpenny`
+
 ## AI coding agent skills
 
 - **[pr-test-receipt](https://github.com/0718lol/pr-test-receipt)** · Pre-PR verification skill that checks your Git diff, isolates committed `HEAD` when the working tree is dirty, catches `0`-test false passes, and outputs a paste-ready PR Test Receipt.
 - **[skill-slim](https://github.com/0718lol/skill-slim)** · Usage-based health check and slim-down for AI coding agent skills, rules, and plugins across Claude Code, Codex, Gemini CLI, and Cursor.
 - **[verify-engineering-work](https://github.com/0718lol/verify-engineering-work)** · Risk-aware reliability workflow for AI coding agents: evidence, precise edits, validation, and measurable evaluation.
 - **[scout-before-build](https://github.com/0718lol/scout-before-build)** · Codex skill that scouts GitHub, product examples, and design references before building new projects.
+
+## Apps
+
+- **[agent-hub](https://github.com/0718lol/agent-hub)** · IM-style multi-agent platform: chat with PM, frontend, backend, QA and DevOps agents to drive the whole dev workflow, with live preview, a DAG canvas and code review.
+- **[personal-ai-os](https://github.com/0718lol/personal-ai-os)** · Local-first personal AI workspace for PDFs, notes, search, memory, tasks and lightweight agents.
+- **[feedback-pipeline](https://github.com/0718lol/feedback-pipeline)** · Multi-platform user-feedback ingestion and LLM analysis pipeline. Every AI conclusion traces back to the original post.
 
 ## Open source contributions
 

@@ -15,6 +15,7 @@ I build tools that make AI coding agents **cheaper, leaner and more honest** —
 
 ## Apps
 
+- **[morpho](https://github.com/0718lol/morpho)** · Local-first universal file converter for images, audio/video, documents, PDFs and OCR — Rust + Tauri desktop app & CLI.
 - **[agent-hub](https://github.com/0718lol/agent-hub)** · IM-style multi-agent platform: chat with PM, frontend, backend, QA and DevOps agents to drive the whole dev workflow, with live preview, a DAG canvas and code review.
 - **[personal-ai-os](https://github.com/0718lol/personal-ai-os)** · Local-first personal AI workspace for PDFs, notes, search, memory, tasks and lightweight agents.
 - **[feedback-pipeline](https://github.com/0718lol/feedback-pipeline)** · Multi-platform user-feedback ingestion and LLM analysis pipeline. Every AI conclusion traces back to the original post.

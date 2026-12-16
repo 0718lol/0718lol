@@ -5,6 +5,9 @@ I build tools that make AI coding agents **cheaper, leaner and more honest** —
 ## ⭐ Featured
 
 - **[tokenpenny](https://github.com/0718lol/tokenpenny)** · See where your AI coding agents' tokens and dollars actually go — by project, branch and PR, across Claude Code, Codex, Gemini CLI, OpenCode and DeepSeek Harness. 100% local, zero config: `npx tokenpenny`
+- **[mcp-gate](https://github.com/0718lol/mcp-gate)** · Zero-trust local firewall, bidirectional secret redactor, tool-poisoning detector and flight recorder for AI Agents & MCP servers — single Rust binary.
+- **[mcp-arena](https://github.com/0718lol/mcp-arena)** · Open-source AI Agent & MCP real-world eval engine with click-to-replay failure traces and live leaderboard.
+- **[traceflight](https://github.com/0718lol/traceflight)** · Local-first AI Agent & MCP flight recorder, active runaway circuit breaker, SQLite FTS5 analytics and React/Tailwind studio (zero runtime deps).
 
 ## AI coding agent skills
 
@@ -16,8 +19,10 @@ I build tools that make AI coding agents **cheaper, leaner and more honest** —
 ## Apps
 
 - **[morpho](https://github.com/0718lol/morpho)** · Local-first universal file converter for images, audio/video, documents, PDFs and OCR — Rust + Tauri desktop app & CLI.
+- **[branchlens](https://github.com/0718lol/branchlens)** · Local-first multi-branch AI deep research canvas with deterministic verbatim citation provenance, PDF/arXiv import and Ollama/BYOK streaming.
 - **[agent-hub](https://github.com/0718lol/agent-hub)** · IM-style multi-agent platform: chat with PM, frontend, backend, QA and DevOps agents to drive the whole dev workflow, with live preview, a DAG canvas and code review.
 - **[personal-ai-os](https://github.com/0718lol/personal-ai-os)** · Local-first personal AI workspace for PDFs, notes, search, memory, tasks and lightweight agents.
+- **[cfop-3d-classroom](https://github.com/0718lol/cfop-3d-classroom)** · Interactive 3D CFOP teaching app with 134 training cases, learning paths, timed exams, and persistent learner profiles (Node.js + JSON/Firestore).
 - **[feedback-pipeline](https://github.com/0718lol/feedback-pipeline)** · Multi-platform user-feedback ingestion and LLM analysis pipeline. Every AI conclusion traces back to the original post.
 
 ## Open source contributions

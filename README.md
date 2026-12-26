@@ -1,51 +1,19 @@
-# 0718lol
+# Hi, I'm 0718lol
 
-I build tools that make AI coding agents **cheaper, leaner and more honest** — and fix bugs upstream in the libraries they run on.
+Software developer working mostly with **TypeScript, Python, Go, and Rust**. I enjoy building local-first desktop/CLI tools and digging into tricky edge cases in libraries I use.
 
-## ⭐ Featured
+## Projects
 
-- **[tokenpenny](https://github.com/0718lol/tokenpenny)** · See where your AI coding agents' tokens and dollars actually go — by project, branch and PR, across Claude Code, Codex, Gemini CLI, OpenCode and DeepSeek Harness. 100% local, zero config: `npx tokenpenny`
-- **[mcp-gate](https://github.com/0718lol/mcp-gate)** · Zero-trust local firewall, bidirectional secret redactor, tool-poisoning detector and flight recorder for AI Agents & MCP servers — single Rust binary.
-- **[mcp-arena](https://github.com/0718lol/mcp-arena)** · Open-source AI Agent & MCP real-world eval engine with click-to-replay failure traces and live leaderboard.
-- **[traceflight](https://github.com/0718lol/traceflight)** · Local-first AI Agent & MCP flight recorder, active runaway circuit breaker, SQLite FTS5 analytics and React/Tailwind studio (zero runtime deps).
+- **[morpho](https://github.com/0718lol/morpho)** — Local-first universal file converter (images, audio/video, PDF, OCR) built with Rust + Tauri.
+- **[cfop-3d-classroom](https://github.com/0718lol/cfop-3d-classroom)** — Interactive 3D Rubik's Cube CFOP trainer with 134 cases, learning paths, and timed exams.
+- **[tokenpenny](https://github.com/0718lol/tokenpenny)** — Local CLI to inspect token and cost breakdowns across coding assistants (`npx tokenpenny`).
+- **[mcp-gate](https://github.com/0718lol/mcp-gate)** — Single-binary Rust local proxy and secret redactor for MCP servers.
+- **[branchlens](https://github.com/0718lol/branchlens)** — Local-first multi-branch research canvas with verbatim source citations.
 
-## AI coding agent skills
+## Selected merged contributions
 
-- **[pr-test-receipt](https://github.com/0718lol/pr-test-receipt)** · Pre-PR verification skill that checks your Git diff, isolates committed `HEAD` when the working tree is dirty, catches `0`-test false passes, and outputs a paste-ready PR Test Receipt.
-- **[skill-slim](https://github.com/0718lol/skill-slim)** · Usage-based health check and slim-down for AI coding agent skills, rules, and plugins across Claude Code, Codex, Gemini CLI, and Cursor.
-- **[verify-engineering-work](https://github.com/0718lol/verify-engineering-work)** · Risk-aware reliability workflow for AI coding agents: evidence, precise edits, validation, and measurable evaluation.
-- **[scout-before-build](https://github.com/0718lol/scout-before-build)** · Codex skill that scouts GitHub, product examples, and design references before building new projects.
-
-## Apps
-
-- **[morpho](https://github.com/0718lol/morpho)** · Local-first universal file converter for images, audio/video, documents, PDFs and OCR — Rust + Tauri desktop app & CLI.
-- **[branchlens](https://github.com/0718lol/branchlens)** · Local-first multi-branch AI deep research canvas with deterministic verbatim citation provenance, PDF/arXiv import and Ollama/BYOK streaming.
-- **[agent-hub](https://github.com/0718lol/agent-hub)** · IM-style multi-agent platform: chat with PM, frontend, backend, QA and DevOps agents to drive the whole dev workflow, with live preview, a DAG canvas and code review.
-- **[personal-ai-os](https://github.com/0718lol/personal-ai-os)** · Local-first personal AI workspace for PDFs, notes, search, memory, tasks and lightweight agents.
-- **[cfop-3d-classroom](https://github.com/0718lol/cfop-3d-classroom)** · Interactive 3D CFOP teaching app with 134 training cases, learning paths, timed exams, and persistent learner profiles (Node.js + JSON/Firestore).
-- **[feedback-pipeline](https://github.com/0718lol/feedback-pipeline)** · Multi-platform user-feedback ingestion and LLM analysis pipeline. Every AI conclusion traces back to the original post.
-
-## Open source contributions
-
-- **Orca** · 10 merged fixes covering Git settled-diff `ctime` cache invalidation, Windows branch prefix validation, `nvm` default lookup with `..` in home paths, IPC shortcut error unwrapping, stacked GitLab Draft/WIP prefixes, multiline `SKILL.md` scalars, CommonMark code fences in Telegram, mid-word apostrophes in task search, literal `+`/`,` keybinding parsing, and empty CLI selector/condition flags. [PR #80589](https://github.com/stablyai/orca/pull/80589) · [PR #80586](https://github.com/stablyai/orca/pull/80586) · [PR #80582](https://github.com/stablyai/orca/pull/80582) · [PR #80581](https://github.com/stablyai/orca/pull/80581) · [PR #76226](https://github.com/stablyai/orca/pull/76226) · [PR #64107](https://github.com/stablyai/orca/pull/64107) · [PR #62875](https://github.com/stablyai/orca/pull/62875) · [PR #47710](https://github.com/stablyai/orca/pull/47710) · [PR #47639](https://github.com/stablyai/orca/pull/47639) · [PR #47614](https://github.com/stablyai/orca/pull/47614)
-- **fasthttp** · Stopped `PipelineClient.PendingRequests` from spawning background pipeline workers and fixed case-insensitive `Accept-Encoding` header matching. [Merged PR #2748](https://github.com/valyala/fasthttp/pull/2748) · [Merged PR #2709](https://github.com/valyala/fasthttp/pull/2709)
-- **Fiber / Echo / urfave/cli** · Prevented relative request URLs from extending authority-only base URLs in Fiber, stopped Echo rate-limit header computation from mutating limiter state, and implemented Go `Unwrap() []error` on `urfave/cli` `multiError`. [Fiber #5062](https://github.com/gofiber/fiber/pull/5062) · [Echo #3283](https://github.com/labstack/echo/pull/3283) · [urfave/cli #2611](https://github.com/urfave/cli/pull/2611)
-- **n8n** · Fixed Shopify OAuth2 credential to request expiring offline tokens. [Merged PR #47410](https://github.com/n8n-io/n8n/pull/47410)
-- **redis-py** · Loaded mTLS client certificate chains when `verify_tls=False` and fixed 1 ms float drift in datetime-to-millisecond expiry conversions. [Merged PR #4780](https://github.com/redis/redis-py/pull/4780) · [Merged PR #4595](https://github.com/redis/redis-py/pull/4595)
-- **Rea** · Reported interior gaps, nonzero alignment padding, and overlaps as unknown ROMFS coverage. [Merged PR #23246](https://github.com/morluto/rea/pull/23246)
-- **OpenAI Agents SDK** · Co-authored the `v0.26.1` fix for replaying Chat Completions handoffs with null reasoning content, and reported three additional streaming and strict-schema bugs fixed upstream. [Co-authored PR #6254](https://github.com/openai/openai-agents-python/pull/6254) · [Fixed PR #6251](https://github.com/openai/openai-agents-python/pull/6251) · [Fixed PR #6281](https://github.com/openai/openai-agents-python/pull/6281)
-- **Dify / FastGPT** · Fixed Arabic and Lao date locale loading in Dify, fixed unmatched OpenSandbox file edits in FastGPT, and reported dropped parallel tasks on stop. [Dify #45571](https://github.com/langgenius/dify/pull/45571) · [FastGPT #8338](https://github.com/labring/FastGPT/pull/8338) · [Issue #8566](https://github.com/labring/FastGPT/issues/8566) · [Merged fix #8570](https://github.com/labring/FastGPT/pull/8570)
-- **Babel** · Fixed compact decimal plural selection to use the rounded display value instead of the pre-rounding value. [Merged PR #1430](https://github.com/python-babel/babel/pull/1430) · [Issue #1429](https://github.com/python-babel/babel/issues/1429)
-- **Pipelock / Crit / HAMi** · Hardened RFC3339Nano timestamp validation in Pipelock's Python verifier, preserved trailing blank context lines in Crit's unified diff parser, and documented global Helm settings in HAMi. [Pipelock #2423](https://github.com/pipelab-org/pipelock/pull/2423) · [Crit #1311](https://github.com/tomasz-tomczyk/crit/pull/1311) · [HAMi #3208](https://github.com/Project-HAMi/HAMi/pull/3208)
-- **Shiping** · Added a single-instance lock to prevent config resets on relaunch and fixed floating toolbar placement and keyboard bounds near the menu bar. [Merged PR #151](https://github.com/ooboqoo/shiping/pull/151) · [Merged PR #155](https://github.com/ooboqoo/shiping/pull/155)
-- **LangGraph / Transformers / SQLFluff / life-distributable** · Reported and verified upstream fixes for `Overwrite` on `DeltaChannels` ([LangGraph #9757](https://github.com/langchain-ai/langgraph/issues/9757) · [Fix #9772](https://github.com/langchain-ai/langgraph/pull/9772)), Top-H boundary regression tests ([Fork PR #1](https://github.com/Andreas-Hum/transformers/pull/1) · [Transformers #50471](https://github.com/huggingface/transformers/pull/50471)), AgentScan reopen flow ([SQLFluff #9054](https://github.com/sqlfluff/sqlfluff/issues/9054) · [Fix #9107](https://github.com/sqlfluff/sqlfluff/pull/9107)), and `--until` boundary dates ([life-distributable #146](https://github.com/mattabate/life-distributable/issues/146) · [Fix #147](https://github.com/mattabate/life-distributable/pull/147)).
-
-## Open pull requests
-
-- **Prometheus (`client_golang`)** · Approved fix for Remote Write response-header ordering after status normalization, and UTF-8 `$`-prefix / label-boundary `dimHash` collision fix. [Approved PR #2308](https://github.com/prometheus/client_golang/pull/2308) · [Open PR #2315](https://github.com/prometheus/client_golang/pull/2315)
-- **Svelte** · Reset spring momentum after instant/hard set and preserve transition CSS declarations with empty segments or colons. [Open PR #19995](https://github.com/sveltejs/svelte/pull/19995) · [Open PR #19997](https://github.com/sveltejs/svelte/pull/19997)
-- **vLLM / SGLang / llama.cpp** · Tool-call parser streaming & schema coercion fixes across vLLM and SGLang, and bounds checks in `gguf-py`. [vLLM #75541](https://github.com/vllm-project/vllm/pull/75541) · [vLLM #74036](https://github.com/vllm-project/vllm/pull/74036) · [SGLang #57949](https://github.com/sgl-project/sglang/pull/57949) · [llama.cpp #34664](https://github.com/ggml-org/llama.cpp/pull/34664)
-- **Promptfoo** · Safe variable-reference resolution with bounded Nunjucks expansion, scope-aware local bindings, and incremental cycle detection. [Open PR #12248](https://github.com/promptfoo/promptfoo/pull/12248)
-- **n8n** · Discord `continueOnFail` error output, Google Drive resource ID trimming, and ActiveCampaign raw pagination. [Open PR #47411](https://github.com/n8n-io/n8n/pull/47411) · [Open PR #47283](https://github.com/n8n-io/n8n/pull/47283) · [Open PR #47281](https://github.com/n8n-io/n8n/pull/47281)
-- **chi / zerolog / redis-py / Crit** · Percent-encoded `RedirectSlashes` in chi, multi-error stack unwrapping in zerolog, OCSP `ResponderID.byKey` matching in redis-py, and non-interactive `tryGitFetch` in Crit. [chi #1304](https://github.com/go-chi/chi/pull/1304) · [zerolog #874](https://github.com/rs/zerolog/pull/874) · [redis-py #4836](https://github.com/redis/redis-py/pull/4836) · [Crit #1312](https://github.com/tomasz-tomczyk/crit/pull/1312)
-- **Dify / OpenCode / Hermes Agent / Babel / CrewAI** · [Dify #47563](https://github.com/langgenius/dify/pull/47563) · [OpenCode #70649](https://github.com/anomalyco/opencode/pull/70649) · [Hermes #169229](https://github.com/NousResearch/hermes-agent/pull/169229) · [Babel #1501](https://github.com/python-babel/babel/pull/1501) · [CrewAI #9678](https://github.com/crewAIInc/crewAI/pull/9678)
+- **[stablyai/orca](https://github.com/stablyai/orca)** — 11 merged fixes across Git/GitLab/Bitbucket parsing, Windows path/branch handling, Markdown/YAML edge cases, and IPC error handling.
+- **[valyala/fasthttp](https://github.com/valyala/fasthttp)** — Avoided spawning pipeline workers in `PipelineClient.PendingRequests` ([#2748](https://github.com/valyala/fasthttp/pull/2748)) and fixed case-insensitive `Accept-Encoding` matching ([#2709](https://github.com/valyala/fasthttp/pull/2709)).
+- **[redis/redis-py](https://github.com/redis/redis-py)** — Loaded mTLS client certificate chains with `verify_tls=False` ([#4780](https://github.com/redis/redis-py/pull/4780)) and fixed 1 ms float drift in expiry conversion ([#4595](https://github.com/redis/redis-py/pull/4595)).
+- **Go ecosystem** — Merged fixes in [gofiber/fiber#5062](https://github.com/gofiber/fiber/pull/5062), [labstack/echo#3283](https://github.com/labstack/echo/pull/3283), and [urfave/cli#2611](https://github.com/urfave/cli/pull/2611).
+- **Python & workflow tools** — Merged fixes in [python-babel/babel#1430](https://github.com/python-babel/babel/pull/1430), [n8n-io/n8n#47410](https://github.com/n8n-io/n8n/pull/47410), [openai/openai-agents-python#6254](https://github.com/openai/openai-agents-python/pull/6254), and [tomasz-tomczyk/crit#1311](https://github.com/tomasz-tomczyk/crit/pull/1311).

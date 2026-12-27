@@ -4,11 +4,13 @@ Software developer working mostly with **TypeScript, Python, Go, and Rust**. I e
 
 ## Projects
 
-- **[morpho](https://github.com/0718lol/morpho)** — Local-first universal file converter (images, audio/video, PDF, OCR) built with Rust + Tauri.
-- **[cfop-3d-classroom](https://github.com/0718lol/cfop-3d-classroom)** — Interactive 3D Rubik's Cube CFOP trainer with 134 cases, learning paths, and timed exams.
+- **[mcp-gate](https://github.com/0718lol/mcp-gate)** — Single-binary Rust local firewall, secret redactor, and flight recorder for MCP servers (`brew install 0718lol/tap/mcp-gate`).
 - **[tokenpenny](https://github.com/0718lol/tokenpenny)** — Local CLI to inspect token and cost breakdowns across coding assistants (`npx tokenpenny`).
-- **[mcp-gate](https://github.com/0718lol/mcp-gate)** — Single-binary Rust local proxy and secret redactor for MCP servers.
-- **[branchlens](https://github.com/0718lol/branchlens)** — Local-first multi-branch research canvas with verbatim source citations.
+- **[skill-slim](https://github.com/0718lol/skill-slim)** — Health check and reversible slim-down for AI coding agent skills and context files (`npx skill-slim`).
+- **[morpho](https://github.com/0718lol/morpho)** — Local-first universal file converter (images, audio/video, PDF, OCR) built with Rust + Tauri.
+- **[cfop-3d-classroom](https://github.com/0718lol/cfop-3d-classroom)** — Interactive 3D Rubik's Cube CFOP trainer with 134 cases, learning paths, and timed exams ([live demo](https://0718lol.github.io/cfop-3d-classroom/)).
+- **[branchlens](https://github.com/0718lol/branchlens)** — Local-first multi-branch research canvas with verbatim source citations ([live demo](https://0718lol.github.io/branchlens/)).
+- **[agent-hub](https://github.com/0718lol/agent-hub)** — IM-style multi-agent development workspace with live execution DAG, sandboxed QA, and hot-reload preview.
 
 ## Selected merged contributions
 
